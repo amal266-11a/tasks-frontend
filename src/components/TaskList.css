@@ -1,0 +1,117 @@
+/* الحاوية الأساسية */
+.task-container {
+  max-width: 600px;       /* عرض ثابت ومرتب */
+  margin: 0 auto;         /* يخلي كل شيء بالنص */
+  text-align:center; 
+  padding-top: 20px;
+  display: flex;
+   flex-direction: column;
+    align-items: center;
+}
+
+/* عنوان الصفحة */
+.task-title-main {
+  font-size: 30px;
+  font-weight: bold;
+  color: #d88fb4;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* الكارد */
+.task-card {
+  width: 100%;
+  max-width: 500px; /* عرض ثابت وناعم */                 /* ياخذ عرض الحاوية */
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 0 auto 20px auto;    /* يخلي الكارد بالنص */
+  border: 1px solid #f3d9e5;
+  box-shadow: 0 4px 10px rgba(216, 143, 180, 0.15);
+  text-align:left;
+  align-items: center;
+}
+
+/* عنوان المهمة */
+.task-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #b85f8e;
+  margin-bottom: 5px;
+}
+
+/* الوصف */
+.task-desc {
+  color: #6b6b6b;
+  margin-bottom: 15px;
+}
+
+/* الأزرار */
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  margin: 5px;
+  transition: 0.2s;
+}
+
+.btn-edit {
+  background: #f4b6d4;
+}
+
+.btn-edit:hover {
+  background: #e79dc4;
+}
+
+.btn-complete {
+  background: #b093a0;
+}
+
+.btn-complete:hover {
+  background: #f5c0d9ea;
+}
+
+.btn-delete {
+  background: #ff6b81;
+}
+
+.btn-delete:hover {
+  background: #e85a70;
+}
+
+.btn-save {
+  background: #e79dc5c1;
+}
+
+.btn-cancel {
+  background: #aaa;
+}
+
+/* حقول التعديل */
+.edit-input {
+  width: 90%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e3bcd3;
+  margin-bottom: 10px;
+}
+
+/* زر الباتش */
+.bulk-btn {
+  background: #d88fb4;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.bulk-btn:disabled {
+  background: #e3c7d7;
+  cursor: not-allowed;
+}
